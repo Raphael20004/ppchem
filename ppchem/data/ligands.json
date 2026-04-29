@@ -1,0 +1,280 @@
+{
+  "H": {
+    "name": "hydrido",
+    "SMILES": "[H]",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["H"],
+    "charge": 0
+  },
+
+  "F": {
+    "name": "fluoro",
+    "SMILES": "F",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["F"],
+    "charge": -1
+  },
+
+  "Cl": {
+    "name": "chloro",
+    "SMILES": "Cl",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["Cl"],
+    "charge": -1
+  },
+
+  "Br": {
+    "name": "bromo",
+    "SMILES": "Br",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["Br"],
+    "charge": -1
+  },
+
+  "I": {
+    "name": "iodo",
+    "SMILES": "I",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["I"],
+    "charge": -1
+  },
+
+  "N": {
+    "name": "nitrido",
+    "SMILES": "N",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -3
+  },
+
+  "N3": {
+    "name": "azido",
+    "SMILES": "N=[N+]=N",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -1
+  },
+
+  "CN": {
+    "name": "cyano",
+    "SMILES": "C#N",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["C"],
+    "charge": -1
+  },
+
+  "NC": {
+    "name": "isocyano",
+    "SMILES": "N#C",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -1
+  },
+
+  "SCN": {
+    "name": "thiocyanato",
+    "SMILES": "SC#N",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["S"],
+    "charge": -1
+  },
+
+  "NCS": {
+    "name": "isothiocyanato",
+    "SMILES": "N=C=S",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -1
+  },
+
+  "OH": {
+    "name": "hydroxo",
+    "SMILES": "O",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["O"],
+    "charge": -1
+  },
+
+  "H2O": {
+    "name": "aqua",
+    "SMILES": "O",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["O"],
+    "charge": 0
+  },
+
+  "CO": {
+    "name": "carbonyl",
+    "SMILES": "C#O",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["C"],
+    "charge": 0
+  },
+
+  "CS": {
+    "name": "thiocarbonyl",
+    "SMILES": "C#S",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["C"],
+    "charge": 0
+  },
+
+  "NO+": {
+    "name": "nitrosyl cation",
+    "SMILES": "N=O",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": 1
+  },
+
+  "NO": {
+    "name": "nitrosyl",
+    "SMILES": "N=O",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -1
+  },
+
+  "NO2": {
+    "name": "nitro",
+    "SMILES": "O=N=O",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -1
+  },
+
+  "ONO": {
+    "name": "nitrito",
+    "SMILES": "O=N=O",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["O"],
+    "charge": -1
+  },
+
+  "PR3": {
+    "name": "phosphine",
+    "SMILES": "P",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["P"],
+    "charge": 0
+  },
+
+  "NH3": {
+    "name": "ammine",
+    "SMILES": "N",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": 0
+  },
+
+  "MeNH2": {
+    "name": "methylamine",
+    "SMILES": "CN",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": 0
+  },
+
+  "NH2": {
+    "name": "amido",
+    "SMILES": "N",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -1
+  },
+
+  "NH": {
+    "name": "imido",
+    "SMILES": "N",
+    "type": "X",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": -2
+  },
+
+  "en": {
+    "name": "ethylenediamine",
+    "SMILES": "NCCN",
+    "type": "L",
+    "denticity": 2,
+    "donor_atoms": ["N", "N"],
+    "charge": 0
+  },
+
+  "18C6": {
+    "name": "18-crown-6",
+    "SMILES": "C1COCCOCCOCCOCCOCCO1",
+    "type": "L",
+    "denticity": 6,
+    "donor_atoms": ["O"],
+    "charge": 0
+  },
+
+  "pip": {
+    "name": "piperidine",
+    "SMILES": "C1CCNCC1",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": 0
+  },
+
+  "py": {
+    "name": "pyridine",
+    "SMILES": "c1ccncc1",
+    "type": "L",
+    "denticity": 1,
+    "donor_atoms": ["N"],
+    "charge": 0
+  },
+
+  "ox": {
+    "name": "oxalato",
+    "SMILES": "OC(=O)C(=O)O",
+    "type": "X",
+    "denticity": 2,
+    "donor_atoms": ["O", "O"],
+    "charge": -2
+  },
+
+  "edta": {
+    "name": "EDTA",
+    "SMILES": "NCCNCCNCCN",
+    "type": "X",
+    "denticity": 6,
+    "donor_atoms": ["N", "N", "O", "O", "O", "O"],
+    "charge": -4
+  },
+
+  "acac": {
+    "name": "acetylacetonato",
+    "SMILES": "CC(=O)CC(=O)C",
+    "type": "X",
+    "denticity": 2,
+    "donor_atoms": ["O", "O"],
+    "charge": -1
+  }
+}

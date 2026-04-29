@@ -1,0 +1,147 @@
+{
+  "Sc": { 
+    "symbol": "Sc", 
+    "name": "Scandium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Ti": { 
+    "symbol": "Ti", 
+    "name": "Titanium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "V": {  
+    "symbol": "V", 
+    "name": "Vanadium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Cr": { 
+    "symbol": "Cr", 
+    "name": "Chromium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Mn": { 
+    "symbol": "Mn", 
+    "name": "Manganese", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Fe": { 
+    "symbol": "Fe", 
+    "name": "Iron", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Co": { 
+    "symbol": "Co", 
+    "name": "Cobalt", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Ni": { 
+    "symbol": "Ni", 
+    "name": "Nickel", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Cu": { 
+    "symbol": "Cu", 
+    "name": "Copper", 
+    "preferred_geometry": "square_planar" 
+  },
+  "Zn": { 
+    "symbol": "Zn", 
+    "name": "Zinc", 
+    "preferred_geometry": "tetrahedral" 
+  },
+  "Y": {  
+    "symbol": "Y", 
+    "name": "Yttrium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Zr": { 
+    "symbol": "Zr", 
+    "name": "Zirconium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Nb": { 
+    "symbol": "Nb", 
+    "name": "Niobium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Mo": { 
+    "symbol": "Mo", 
+    "name": "Molybdenum", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Tc": { 
+    "symbol": "Tc", 
+    "name": "Technetium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Ru": { 
+    "symbol": "Ru", 
+    "name": "Ruthenium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Rh": { 
+    "symbol": "Rh", 
+    "name": "Rhodium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Pd": { 
+    "symbol": "Pd", 
+    "name": "Palladium", 
+    "preferred_geometry": "square_planar" 
+  },
+  "Ag": { 
+    "symbol": "Ag", 
+    "name": "Silver", 
+    "preferred_geometry": "linear" 
+  },
+  "Cd": { 
+    "symbol": "Cd", 
+    "name": "Cadmium", 
+    "preferred_geometry": "tetrahedral" 
+  },
+  "Hf": { 
+    "symbol": "Hf", 
+    "name": "Hafnium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Ta": { 
+    "symbol": "Ta", 
+    "name": "Tantalum", 
+    "preferred_geometry": "octahedral" 
+  },
+  "W": {  
+    "symbol": "W", 
+    "name": "Tungsten", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Re": { 
+    "symbol": "Re", 
+    "name": "Rhenium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Os": { 
+    "symbol": "Os", 
+    "name": "Osmium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Ir": { 
+    "symbol": "Ir", 
+    "name": "Iridium", 
+    "preferred_geometry": "octahedral" 
+  },
+  "Pt": { 
+    "symbol": "Pt", 
+    "name": "Platinum", 
+    "preferred_geometry": "square_planar" 
+  },
+  "Au": { 
+    "symbol": "Au", 
+    "name": "Gold", 
+    "preferred_geometry": "linear" 
+  },
+  "Hg": { 
+    "symbol": "Hg", 
+    "name": "Mercury", 
+    "preferred_geometry": "linear" 
+  }
+}
